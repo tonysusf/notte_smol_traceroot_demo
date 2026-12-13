@@ -26,7 +26,7 @@ variables take precedence.
 Run the cloud demo with a public URL.
 
 ```sh
-uv run --locked main.py https://example.com
+uv run --locked main.py https://www.yahoo.com/
 ```
 
 To run the Python worker on your computer with only a Notte key, use
@@ -34,7 +34,7 @@ To run the Python worker on your computer with only a Notte key, use
 Cloud mode also uses Smol compute.
 
 ```sh
-uv run --locked main.py --local --output outputs https://example.com
+uv run --locked main.py --local --output outputs https://www.yahoo.com/
 ```
 
 ## Results
